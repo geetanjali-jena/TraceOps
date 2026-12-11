@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-10 11:25:18", "service": "Payment Service", "status": "ERROR", "error": "Database connection pool exhausted", "http_code": 503}
+{"status": "HEALTHY", "error": "No error", "http_code": 200, "response_time_ms": 180, "cpu_usage": 45, "timestamp": "2026-12-11 20:42:58", "service": "Payment Service"}
+{"status": "ERROR", "error": "Database connection pool exhausted", "http_code": 503, "response_time_ms": 2500, "cpu_usage": 95, "timestamp": "2026-12-11 20:43:01", "service": "Payment Service"}
+{"status": "ERROR", "error": "Database connection pool exhausted", "http_code": 503, "response_time_ms": 2500, "cpu_usage": 95, "timestamp": "2026-12-11 20:43:04", "service": "Payment Service"}
+{"status": "ERROR", "error": "Service response timeout", "http_code": 504, "response_time_ms": 4000, "cpu_usage": 98, "timestamp": "2026-12-11 20:43:07", "service": "Payment Service"}
+{"status": "ERROR", "error": "Database connection pool exhausted", "http_code": 503, "response_time_ms": 2500, "cpu_usage": 95, "timestamp": "2026-12-11 20:43:10", "service": "Payment Service"}
