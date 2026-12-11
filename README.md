@@ -85,6 +85,20 @@ The first four agents work together through LangGraph to investigate the inciden
 | Resolution Agent | Recommends corrective actions |
 | Verification Agent | Checks simulated recovery |
 
+
+## Technologies Used
+
+| Technology | Purpose in TraceOps |
+|---|---|
+| Python | Core programming language for the project. |
+| LangGraph | Orchestrates the multi-agent incident investigation workflow. |
+| Gemini API | Powers AI agents for investigation, root cause analysis, and resolution recommendations. |
+| Streamlit | Builds the interactive monitoring and investigation dashboard. |
+| Pandas | Processes and analyzes incident log data. |
+| Scikit-learn | Implements Isolation Forest for ML-based anomaly detection. |
+| JSON | Stores simulated incident records in log files. |
+| Git & GitHub | Version control and project hosting. |
+
 ## Technology Stack
 
 - **Programming Language:** Python
