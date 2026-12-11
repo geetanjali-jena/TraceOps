@@ -238,3 +238,17 @@ GitHub: [geetanjali-jena](https://github.com/geetanjali-jena)
 - Add automated incident notifications and reporting.
 - Extend the system to support multiple application services.
 
+
+## Example Incident Walkthrough
+
+### Scenario: Database Connection Pool Exhaustion
+
+1. **Incident Simulation:** The simulator generates a 503 Service Unavailable error.
+2. **Anomaly Detection:** The ML model analyzes incident metrics and flags unusual behavior.
+3. **AI Investigation:** The agents examine the available logs and metrics.
+4. **Root Cause Analysis:** The system identifies database connection pool exhaustion as the likely cause based on the available evidence.
+5. **Resolution Recommendation:** The Resolution Agent suggests corrective actions.
+6. **Human Approval:** A human reviews and approves or rejects the proposed remediation.
+7. **Verification:** If approved, simulated remediation runs and the Verification Agent checks the service status.
+
+**Expected Outcome:** The dashboard displays the investigation results, approval decision, and verification status.
