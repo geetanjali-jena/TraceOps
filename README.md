@@ -1,0 +1,177 @@
+# TraceOps
+### Autonomous AI-Powered Incident Investigation & Resolution System
+
+TraceOps is an AI-powered incident investigation and resolution prototype designed to automate the analysis of software incidents using multiple specialized AI agents.
+
+It investigates application incidents, identifies potential root causes, recommends solutions, and verifies recovery after simulated remediation, with human approval before execution.
+
+## Key Features
+
+- **Multi-Agent AI Architecture:** Uses specialized agents for incident triage, investigation, root cause analysis, and resolution.
+- **AI-Powered Investigation:** Uses Google's Gemini API to analyze incident information.
+- **ML-Based Anomaly Detection:** Uses Isolation Forest to identify unusual patterns in incident data.
+- **Human-in-the-Loop Approval:** Requires human approval before simulated remediation.
+- **Simulated Remediation:** Demonstrates incident resolution in a controlled environment.
+- **Recovery Verification:** Checks whether the simulated service has recovered.
+- **Interactive Dashboard:** Displays incident information, anomaly detection results, and investigation outcomes.
+
+## System Architecture
+
+```text
+Application Incident Simulation
+             |
+             v
+       Incident Logs
+             |
+             v
+      Anomaly Detection
+             |
+             v
+     LangGraph Workflow
+             |
+             v
+        Triage Agent
+             |
+             v
+    Investigation Agent
+             |
+             v
+      Root Cause Agent
+             |
+             v
+      Resolution Agent
+             |
+             v
+      Human Approval
+             |
+             v
+    Simulated Remediation
+             |
+             v
+     Verification Agent
+             |
+             v
+       Streamlit Dashboard
+```
+
+## AI Agents
+
+| Agent | Responsibility |
+|---|---|
+| Triage Agent | Classifies and prioritizes incidents |
+| Investigation Agent | Examines incident details and evidence |
+| Root Cause Agent | Identifies potential causes |
+| Resolution Agent | Recommends corrective actions |
+| Verification Agent | Checks simulated recovery |
+
+## Technology Stack
+
+- **Programming Language:** Python
+- **AI Model:** Google Gemini API
+- **Agent Orchestration:** LangGraph
+- **Machine Learning:** Scikit-learn, Isolation Forest
+- **Data Processing:** Pandas
+- **Dashboard:** Streamlit
+- **Backend Framework:** FastAPI
+- **Version Control:** Git and GitHub
+
+## Project Structure
+
+```text
+TraceOps/
+│
+├── agents/
+│   ├── triage_agent.py
+│   ├── investigation_agent.py
+│   ├── root_cause_agent.py
+│   ├── resolution_agent.py
+│   └── verification_agent.py
+│
+├── app/
+│   ├── anomaly_detector.py
+│   ├── approval.py
+│   ├── detector.py
+│   ├── log_reader.py
+│   ├── remediation.py
+│   ├── simulator.py
+│   └── workflow.py
+│
+├── logs/
+│   └── application.log
+│
+├── dashboard.py
+├── main.py
+├── requirements.txt
+├── .env
+└── .gitignore
+```
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/geetanjali-jena/TraceOps.git
+cd TraceOps
+```
+
+**2. Create a virtual environment**
+
+```bash
+python -m venv venv
+```
+
+**3. Activate the environment**
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**4. Install dependencies**
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+**5. Configure the Gemini API key**
+
+Create a `.env` file in the project root:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Replace the placeholder with your own Gemini API key.
+
+**6. Run the dashboard**
+
+```bash
+python -m streamlit run dashboard.py
+```
+
+## How It Works
+
+1. The simulator generates application incident records.
+2. Incident data is analyzed for unusual patterns using machine learning.
+3. LangGraph coordinates the specialized AI agents.
+4. The agents investigate the incident and recommend a resolution.
+5. A human reviews and approves or rejects the proposed remediation.
+6. The prototype simulates the remediation and checks the recovery status.
+
+## Safety and Limitations
+
+TraceOps is currently a prototype operating on simulated incident data. Remediation is simulated and does not modify real production infrastructure. Anomaly detection is an initial implementation and has not yet been validated for production use. Root cause conclusions depend on the evidence available in the incident logs.
+
+## Author
+
+**Geetanjali Jena**
+
+B.Tech Computer Science and Engineering | 2027
+
+GitHub: [geetanjali-jena](https://github.com/geetanjali-jena)
+
+---
+
+*TraceOps — Making incident investigation smarter through AI and automation.*
