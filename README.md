@@ -227,3 +227,14 @@ GitHub: [geetanjali-jena](https://github.com/geetanjali-jena)
 
 ### 5. AI Investigation
 ![AI Investigation](screenshots/image1.jpeg)
+
+
+## Future Enhancements
+
+- Integrate real-time monitoring with live application logs and metrics.
+- Add support for PostgreSQL incident storage and historical analysis.
+- Improve anomaly detection using larger and more diverse datasets.
+- Integrate Docker for containerized deployment.
+- Add automated incident notifications and reporting.
+- Extend the system to support multiple application services.
+
