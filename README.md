@@ -175,3 +175,20 @@ GitHub: [geetanjali-jena](https://github.com/geetanjali-jena)
 ---
 
 *TraceOps — Making incident investigation smarter through AI and automation.*
+
+## Project Screenshots
+
+### 1. Main Dashboard
+![Main Dashboard](screenshots/image3.jpeg)
+
+### 2. ML Anomaly Detection
+![ML Anomaly Detection](screenshots/image2.jpeg)
+
+### 3. Service Response Time
+![Service Response Time](screenshots/image4.jpeg)
+
+### 4. Incident Severity Distribution
+![Incident Severity Distribution](screenshots/iamge5.jpeg)
+
+### 5. AI Investigation
+![AI Investigation](screenshots/image1.jpeg)
