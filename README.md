@@ -18,16 +18,17 @@ It investigates application incidents, identifies potential root causes, recomme
 ## System Architecture
 
 ```text
+
 Application Incident Simulation
              |
              v
        Incident Logs
              |
              v
-      Anomaly Detection
+   Monitoring & ML Anomaly Detection
              |
              v
-     LangGraph Workflow
+      LangGraph Orchestrator
              |
              v
         Triage Agent
@@ -42,16 +43,21 @@ Application Incident Simulation
       Resolution Agent
              |
              v
-      Human Approval
-             |
-             v
-    Simulated Remediation
-             |
-             v
-     Verification Agent
+       Human Approval
+          /       \
+      Reject     Approve
+        |           |
+        |           v
+        |    Simulated Remediation
+        |           |
+        |           v
+        |    Verification Agent
+        |           |
+        +-----------+
              |
              v
        Streamlit Dashboard
+
 ```
 
 ## AI Agents
