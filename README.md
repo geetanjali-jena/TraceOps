@@ -59,6 +59,21 @@ Application Incident Simulation
        Streamlit Dashboard
 
 ```
+## AI Agents and Their Responsibilities
+
+TraceOps uses five specialized AI agents to investigate and respond to software incidents.
+
+| Agent | Responsibility |
+|---|---|
+| Triage Agent | Analyzes incoming incidents and determines their severity. |
+| Investigation Agent | Examines incident logs and available metrics to gather evidence. |
+| Root Cause Agent | Identifies the most likely cause based on the available evidence. |
+| Resolution Agent | Recommends suitable solutions to resolve the incident. |
+| Verification Agent | Checks whether the simulated remediation successfully restored service health. |
+
+### Agent Workflow
+
+The first four agents work together through LangGraph to investigate the incident and recommend a resolution. The system then requests human approval before simulated remediation. Finally, the Verification Agent checks the outcome.
 
 ## AI Agents
 
